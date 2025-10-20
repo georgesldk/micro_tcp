@@ -1,0 +1,10 @@
+# ninja log v5
+1	197	1700067529817597731	test/CMakeFiles/test_microtcp_client.dir/test_microtcp_client.c.o	fe9205c437c6c8b4
+0	197	1700067529818955661	lib/CMakeFiles/microtcp.dir/microtcp.c.o	3fd5690d409f4029
+201	251	1700067529874391301	lib/libmicrotcp.dylib	3582b58698cbbfa
+251	279	1700067529902178015	test/test_microtcp_client	90861f552db5dbc6
+1	170	1700067879902668767	lib/CMakeFiles/microtcp.dir/microtcp.c.o	3fd5690d409f4029
+170	216	1700067879951228675	lib/libmicrotcp.dylib	3582b58698cbbfa
+216	248	1700067879983174636	test/test_microtcp_client	90861f552db5dbc6
+1	38	1700067903652592049	test/CMakeFiles/test_microtcp_server.dir/test_microtcp_server.c.o	976139f452ec4331
+38	68	1700067903683858857	test/test_microtcp_server	e7969147d562a27f
